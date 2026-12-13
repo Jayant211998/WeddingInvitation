@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jayant &amp; Harshika – Wedding Invitation</title>
+<meta name="claude:search" content="Mobile wedding invitation for Jayant Gawali and Harshika Arekar, 29 January 2027 in Indore. Open the doors, watch the countdown, see the celebrations, venue maps and a photo story. Blush rose and antique gold with rose garlands, traditional Marathi touches, in English, Hindi and Marathi.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbeee9;--paper:#fffaf7;--maroon:#6b2c4a;--deep:#43182e;--saffron:#b0703a;--gold:#c79a5a;--leaf:#7a8f63;--rose:#e08aa0;--ink:#3b2230;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{background:var(--cream);color:var(--ink);font-family:'Cormorant Garamond','Tiro Devanagari Hindi',Georgia,serif;font-size:18px;line-height:1.5;overflow-x:hidden}
+html[lang=hi] body,html[lang=mr] body{font-family:'Tiro Devanagari Hindi','Cormorant Garamond',serif;line-height:1.65}
+body.lock{overflow:hidden;height:100%}
+h1,h2,h3,p{font-weight:500}
+.script{font-family:'Pinyon Script','Tiro Devanagari Hindi',cursive}
+html[lang=hi] .script,html[lang=mr] .script{font-family:'Tiro Devanagari Hindi',serif}
+section{position:relative;padding:56px 22px;text-align:center}
+h2{font-size:34px;color:var(--maroon);margin-bottom:6px}
+.sub{color:var(--gold);font-style:italic;margin-bottom:22px}
+.fl{width:22px;height:22px;color:var(--rose)}
+.div{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px auto;max-width:260px;color:var(--gold)}
+.div::before,.div::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}
+.div::after{transform:scaleX(-1)}
+.paith{height:14px;background:linear-gradient(135deg,var(--gold) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--gold) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(315deg,var(--gold) 25%,transparent 25%) 0 0/14px 14px,linear-gradient(45deg,var(--gold) 25%,transparent 25%) 0 0/14px 14px,var(--maroon)}
+.gar{height:28px;background:radial-gradient(circle at 0 6px,#55703a 0 5px,transparent 6px) 0 0/28px 28px repeat-x,radial-gradient(circle at 14px 14px,#f6c453 0 2px,#f4a6b8 3px 8px,#d9728f 9px 10px,transparent 11px) 0 0/28px 28px repeat-x;transform-origin:top;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(.5deg)}}
+/* petals + lang + music */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.pt{position:absolute;top:-30px;width:11px;height:15px;border-radius:80% 0 80% 0;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--dx),110vh,0) rotate(540deg)}}
+.lang{position:fixed;z-index:30;top:calc(env(safe-area-inset-top,0px) + 10px);right:10px;display:flex;gap:4px;background:rgba(255,250,247,.92);border:1px solid var(--gold);border-radius:20px;padding:3px}
+.lang button{border:0;background:none;font:inherit;font-size:15px;color:var(--maroon);padding:2px 10px;border-radius:16px;cursor:pointer}
+.lang button.on{background:var(--maroon);color:var(--cream)}
+#mus{position:fixed;z-index:30;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:var(--maroon);color:var(--cream);font-size:18px;cursor:pointer;display:none}
+#mus.show{display:block}
+#mus.play::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:1px solid var(--gold);animation:ring 2s infinite}
+@keyframes ring{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+/* cover */
+#cover{position:fixed;inset:0;z-index:50}
+.half{position:absolute;top:0;bottom:0;width:50.2%;background:linear-gradient(#6b2c4a,#43182e);transition:transform 1.6s cubic-bezier(.7,0,.2,1)}
+.half.l{left:0;border-right:1px solid var(--gold)}.half.r{right:0}
+.half .gar{margin-top:env(safe-area-inset-top,0px)}
+.half::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:inherit}
+.half .paith{position:absolute;bottom:0;left:0;right:0}
+#cover.open .l{transform:translateX(-101%)}#cover.open .r{transform:translateX(101%)}
+.cc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:var(--cream);text-align:center;transition:opacity .6s}
+#cover.open .cc{opacity:0;pointer-events:none}
+.seal{width:190px;height:190px;border-radius:50%;border:2px solid var(--gold);background:#fffaf7;padding:0;cursor:pointer;position:relative;box-shadow:0 0 0 7px rgba(199,154,90,.3)}.seal img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.seal::after{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid var(--gold);animation:ring 2.2s infinite}
+.cc small{font-size:18px;color:#f1d493;letter-spacing:.04em}
+.cc .nm2{font-size:34px}
+/* hero */
+.hero{background:radial-gradient(ellipse at 50% 30%,#fbe3e2,#eebcc6);min-height:100svh;padding:60px 16px 34px;display:grid;place-items:center;overflow:hidden}
+.arch{position:relative;background:var(--cream);width:min(88vw,380px);height:min(76svh,620px);border:1.2px solid var(--gold);border-radius:999px 999px 6px 6px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:70px 22px 30px}
+.arch::before{content:"";position:absolute;inset:7px;border:.7px solid rgba(181,138,47,.7);border-radius:999px 999px 3px 3px;z-index:2;pointer-events:none}
+.bg{position:absolute;inset:-12%;background:center/cover no-repeat;filter:blur(5px);opacity:.55;animation:zoom 18s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.18)}}
+.veil{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(251,238,233,.55),rgba(251,238,233,.1) 70%)}
+.arch>*:not(.bg):not(.veil){position:relative;z-index:3}
+.hero .gan{color:var(--maroon);font-size:18px}
+.hero .shubh{color:var(--saffron);font-size:21px;font-style:italic}
+.nm{font-size:clamp(50px,15vw,66px);line-height:1.02;color:var(--maroon)}
+.amp{font-size:34px;color:var(--gold);line-height:1}
+.hero .when{color:var(--maroon);font-size:20px;margin-top:6px}
+.hero .where{color:var(--leaf);font-size:18px}
+.bloom{position:absolute;width:120px;height:120px;color:var(--rose);opacity:.35;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.rise{opacity:0}
+body.opened .rise{animation:rise 1.2s var(--d,0s) both cubic-bezier(.2,.7,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.scroll{position:absolute;bottom:14px;color:var(--gold);font-size:22px;animation:bob 1.8s infinite;z-index:3}
+@keyframes bob{50%{transform:translateY(6px)}}
+/* invite */
+.invite p.l{max-width:30ch;margin:0 auto 16px;font-size:20px}
+.pair{margin:12px auto;max-width:320px}
+.pair .nm3{font-size:36px;color:var(--maroon);line-height:1.15}
+.pair .of{font-size:17px;color:#6a4a3c}
+.with{color:var(--gold);font-size:30px;margin:4px 0}
+/* countdown */
+.count{background:linear-gradient(var(--paper),var(--cream))}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:18px}
+.cd div{width:68px;padding:16px 0 10px;border:1px solid var(--gold);border-radius:999px 999px 8px 8px;background:var(--paper)}
+.cd b{display:block;font-size:30px;color:var(--maroon);font-weight:600;line-height:1}
+.cd span{font-size:14px;color:var(--gold)}
+/* functions */
+.day{font-size:24px;color:var(--maroon);margin:26px 0 12px;display:flex;align-items:center;justify-content:center;gap:8px}
+.tl{max-width:380px;margin:0 auto;text-align:left;position:relative;padding-left:34px}
+.tl::before{content:"";position:absolute;left:10px;top:6px;bottom:6px;width:1px;background:var(--gold)}
+.card{position:relative;background:var(--paper);border:1px solid var(--gold);border-radius:4px 20px 4px 20px;padding:12px 16px;margin-bottom:14px}
+.card .fl{position:absolute;left:-34px;top:12px;background:var(--cream);border-radius:50%;width:22px;height:22px}
+.card h3{font-size:24px;color:var(--maroon);line-height:1.2}
+.card .tm{color:var(--saffron);font-size:20px;font-weight:600}
+.card .m{font-size:16px;color:#6a4a3c}
+.sw{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1px solid var(--gold)}
+/* venue */
+.vc{max-width:360px;margin:0 auto 22px;background:var(--paper);border:1px solid var(--gold);border-radius:999px 999px 14px 14px;padding:46px 24px 24px}
+.vc h3{font-size:28px;color:var(--maroon)}
+.vc .a{font-size:18px;margin:6px 0 4px}
+.vc .tm{color:var(--saffron);font-size:19px}
+.btn{display:inline-block;margin-top:14px;padding:10px 22px;border-radius:30px;background:var(--maroon);color:var(--cream);text-decoration:none;font-size:17px;border:1px solid var(--gold)}
+/* story */
+.story{background:linear-gradient(var(--cream),var(--paper))}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 11vw 16px;margin:0 -22px;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.sl{flex:0 0 78vw;max-width:310px;scroll-snap-align:center;margin:0}
+.fr{position:relative;border:1px solid var(--gold);padding:7px;background:var(--paper);border-radius:999px 999px 10px 10px}
+.fr img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 6px 6px}
+.fr .fl{position:absolute;bottom:-9px;left:50%;margin-left:-14px;width:28px;height:28px;background:var(--paper);border-radius:50%}
+.sl figcaption{margin-top:16px;font-size:20px;font-style:italic;color:var(--maroon)}
+.dots{display:flex;justify-content:center;gap:8px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#e6c9b8;transition:.3s}
+.dots i.on{background:var(--maroon);transform:scale(1.3)}
+/* close */
+.end .l{font-size:21px;max-width:28ch;margin:0 auto 12px}
+.end .nm2{font-size:38px;color:var(--maroon);margin-top:8px}
+.end .gar{margin:34px -22px -56px}
+.rv{opacity:0;transition:opacity 1s ease,transform 1s ease;transform:scale(.97)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.rise{opacity:1;transform:none}#petals{display:none}}
+</style>
+</head>
+<body class="lock">
+<svg width="0" height="0" style="position:absolute"><symbol id="fl" viewBox="-20 -20 40 40"><g fill="currentColor"><ellipse cx="0" cy="-10" rx="5.5" ry="9"/><ellipse cx="0" cy="-10" rx="5.5" ry="9" transform="rotate(72)"/><ellipse cx="0" cy="-10" rx="5.5" ry="9" transform="rotate(144)"/><ellipse cx="0" cy="-10" rx="5.5" ry="9" transform="rotate(216)"/><ellipse cx="0" cy="-10" rx="5.5" ry="9" transform="rotate(288)"/></g><circle r="4.2" fill="#e8b53c"/></symbol></svg>
+<div id="petals"></div>
+<div class="lang"><button data-l="en" class="on">EN</button><button data-l="hi">हिं</button><button data-l="mr">मरा</button></div>
+<button id="mus" aria-label="Music">♪</button>
+
+<div id="cover">
+ <div class="half l"><div class="gar"></div><div class="paith"></div></div>
+ <div class="half r"><div class="gar"></div><div class="paith"></div></div>
+ <div class="cc">
+  <div data-i="gan"></div>
+  <button class="seal" id="seal" aria-label="Open invitation"><img src="photos/logo.jpg" alt=""></button>
+  <div class="nm2 script"><span data-i="g"></span> &amp; <span data-i="b"></span></div>
+  <small data-i="tap"></small>
+ </div>
+</div>
+
+<main>
+<section class="hero">
+ <div class="arch">
+  <div class="bg" style="background-image:url(photos/logo.jpg)"></div><div class="veil"></div>
+  <svg class="bloom" style="top:60px;left:-40px"><use href="#fl"/></svg>
+  <svg class="bloom" style="bottom:20px;right:-40px;animation-direction:reverse"><use href="#fl"/></svg>
+  <div class="gan rise" style="--d:.2s" data-i="gan"></div>
+  <div class="shubh rise" style="--d:.5s" data-i="shubh"></div>
+  <div class="nm script rise" style="--d:.9s" data-i="g"></div>
+  <div class="amp script rise" style="--d:1.3s">&amp;</div>
+  <div class="nm script rise" style="--d:1.6s" data-i="b"></div>
+  <div class="when rise" style="--d:2.1s" data-i="when"></div>
+  <div class="where rise" style="--d:2.3s" data-i="city"></div>
+  <div class="scroll">⌄</div>
+ </div>
+</section>
+<div class="paith"></div>
+
+<section class="invite rv">
+ <svg class="fl" style="width:34px;height:34px"><use href="#fl"/></svg>
+ <p class="l" data-i="inv"></p>
+ <div class="pair"><div class="nm3 script" data-i="gf"></div><div class="of" data-i="gp"></div></div>
+ <div class="with script">&amp;</div>
+ <div class="pair"><div class="nm3 script" data-i="bf"></div><div class="of" data-i="bp"></div></div>
+</section>
+
+<section class="count rv">
+ <h2 data-i="cdT"></h2><div class="div"><svg class="fl"><use href="#fl"/></svg></div>
+ <div class="cd" id="cd"></div>
+ <a class="btn" id="cal" style="margin-top:24px" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Jayant+%26+Harshika+Wedding+%28Mangalashtak%29&amp;dates=20270129T063200Z%2F20270129T073200Z&amp;details=Wedding+of+Jayant+Gawali+and+Harshika+Arekar&amp;location=Silver+Oak+Vatika%2C+Rajeev+Gandhi+Square%2C+AB+Road%2C+near+Pipliya+Pala%2C+Indore" data-i="calT"></a>
+</section>
+
+<section class="rv">
+ <h2 data-i="fnT"></h2><div class="div"><svg class="fl"><use href="#fl"/></svg></div>
+ <div id="fn"></div>
+</section>
+<div class="paith"></div>
+
+<section class="rv">
+ <h2 data-i="vnT"></h2><div class="div"><svg class="fl"><use href="#fl"/></svg></div>
+ <div id="vn"></div>
+</section>
+
+<section class="story rv">
+ <h2 data-i="stT"></h2><div class="div"><svg class="fl"><use href="#fl"/></svg></div>
+ <div class="car" id="car">
+<figure class="sl"><div class="fr"><img src="photos/photo-1.jpg" alt="" style="object-position:45% 40%"><svg class="fl"><use href="#fl"/></svg></div><figcaption data-c="0"></figcaption></figure>
+<figure class="sl"><div class="fr"><img src="photos/photo-2.jpg" alt="" style="object-position:50% 30%"><svg class="fl"><use href="#fl"/></svg></div><figcaption data-c="1"></figcaption></figure>
+<figure class="sl"><div class="fr"><img src="photos/photo-3.jpg" alt="" style="object-position:50% 25%"><svg class="fl"><use href="#fl"/></svg></div><figcaption data-c="2"></figcaption></figure>
+<figure class="sl"><div class="fr"><img src="photos/photo-4.jpg" alt="" style="object-position:50% 25%"><svg class="fl"><use href="#fl"/></svg></div><figcaption data-c="3"></figcaption></figure>
+<figure class="sl"><div class="fr"><img src="photos/photo-5.jpg" alt="" style="object-position:47% 50%"><svg class="fl"><use href="#fl"/></svg></div><figcaption data-c="4"></figcaption></figure>
+</div>
+ <div class="dots" id="dots"></div>
+</section>
+
+<section class="end rv">
+ <svg class="fl" style="width:34px;height:34px"><use href="#fl"/></svg>
+ <p class="l" data-i="hon"></p>
+ <div class="nm2 script" data-i="love"></div>
+ <div class="gar"></div>
+</section>
+<div class="paith"></div>
+</main>
+
+<script>
+var MUSIC='song.mp3';
+var MAPS={silver:'https://www.google.com/maps/place/Silver+oak+vatika/@22.6814425,75.8559988,17z/data=!3m1!4b1!4m6!3m5!1s0x3962fd0b959124c1:0xebd44090dd337645!8m2!3d22.6814425!4d75.8585737!16s%2Fg%2F11bwylzr54?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D',bhopal:'https://www.google.com/maps/search/kanta+shrawan+palace+address/@23.2643482,77.4636378,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D'};
+var T={
+en:{gan:'॥ Shri Ganeshaya Namah ॥',tap:'Tap the seal to open',shubh:'Shubh Vivah',g:'Jayant',b:'Harshika',when:'Friday, 29 January 2027',city:'Indore',
+inv:'With the blessings of our elders, we joyfully invite you to bless the wedding of',gf:'Jayant Gawali',gp:'son of Mr. Vikas Gawali & Mrs. Archana Gawali',bf:'Harshika Arekar',bp:'daughter of Mr. Umesh Arekar & Mrs. Deepali Arekar',
+cdT:'Counting down to Mangalashtak',calT:'Add to calendar',fnT:'Celebrations',vnT:'Venue',stT:'Our Story',hon:'Your presence and blessings will make our day complete.',love:'With love, the Gawali & Arekar families',
+u:['Days','Hours','Minutes','Seconds'],col:'Colour',dress:'Dress code',map:'Open in Google Maps',wed:'Wedding',rec:'Reception',
+days:{28:'Thursday, 28 January',29:'Friday, 29 January',30:'Saturday, 30 January'},
+fn:{haldi:'Haldi',seemanti:'Seemanti Poojan',baraat:'Baraat',mangal:'Mangalashtak',lunch:'Lunch',laxmi:'Laxmi Poojan',recep:'Reception'},
+colv:{yellow:'Yellow'},
+pl:{silver:'Silver Oak Vatika, Indore',bhopal:'Kanta Shrawan Palace'},
+va:{silver:'Silver Oak Vatika, Rajeev Gandhi Square, AB Road, near Pipliya Pala, Indore',bhopal:'Kanta Shrawan Palace, New Four Lane Road, Narela Shankari Rd, Durgesh Vihar, Ayodhya Nagar, Bhopal'},
+vt:{silver:'Friday, 29 January 2027 · Mangalashtak 12:02 PM',bhopal:'Saturday, 30 January 2027 · 7:30 PM'},
+cap:['Where every glance said it all','Simple days, quiet smiles','Every festival, together','Walking into forever, together','The day we said yes']},
+hi:{gan:'॥ श्री गणेशाय नमः ॥',tap:'खोलने के लिए मुहर को छुएँ',shubh:'शुभ विवाह',g:'जयंत',b:'हर्षिका',when:'शुक्रवार, 29 जनवरी 2027',city:'इंदौर',
+inv:'बड़ों के आशीर्वाद से, हम आपको विवाह समारोह में आशीर्वाद देने हेतु सादर आमंत्रित करते हैं',gf:'जयंत गावली',gp:'श्री विकास गावली एवं श्रीमती अर्चना गावली के सुपुत्र',bf:'हर्षिका आरेकर',bp:'श्री उमेश आरेकर एवं श्रीमती दीपाली आरेकर की सुपुत्री',
+cdT:'मंगलाष्टक में शेष समय',calT:'कैलेंडर में जोड़ें',fnT:'समारोह',vnT:'स्थान',stT:'हमारी कहानी',hon:'आपकी उपस्थिति और आशीर्वाद से हमारा दिन पूर्ण होगा।',love:'स्नेह सहित, गावली एवं आरेकर परिवार',
+u:['दिन','घंटे','मिनट','सेकंड'],col:'रंग',dress:'पोशाक',map:'गूगल मैप्स में खोलें',wed:'विवाह',rec:'स्वागत समारोह',
+days:{28:'गुरुवार, 28 जनवरी',29:'शुक्रवार, 29 जनवरी',30:'शनिवार, 30 जनवरी'},
+fn:{haldi:'हल्दी',seemanti:'सीमंत पूजन',baraat:'बारात',mangal:'मंगलाष्टक',lunch:'भोजन',laxmi:'लक्ष्मी पूजन',recep:'स्वागत समारोह'},
+colv:{yellow:'पीला'},
+pl:{silver:'सिल्वर ओक वाटिका, इंदौर',bhopal:'कांता श्रावण पैलेस'},
+va:{silver:'सिल्वर ओक वाटिका, राजीव गांधी चौराहा, एबी रोड, पिपलिया पाला के पास, इंदौर',bhopal:'कांता श्रावण पैलेस, न्यू फोर लेन रोड, नरेला शंकरी रोड, दुर्गेश विहार, अयोध्या नगर, भोपाल'},
+vt:{silver:'शुक्रवार, 29 जनवरी 2027 · मंगलाष्टक दोपहर 12:02',bhopal:'शनिवार, 30 जनवरी 2027 · शाम 7:30'},
+cap:['जहाँ हर नज़र ने सब कह दिया','सादे दिन, मीठी मुस्कान','हर त्योहार, साथ मिलकर','साथ-साथ, उम्र भर की राह पर','वो दिन जब हमने हाँ कहा']},
+mr:{gan:'॥ श्री गणेशाय नमः ॥',tap:'उघडण्यासाठी मुद्रेला स्पर्श करा',shubh:'शुभ विवाह',g:'जयंत',b:'हर्षिका',when:'शुक्रवार, 29 जानेवारी 2027',city:'इंदूर',
+inv:'ज्येष्ठांच्या आशीर्वादाने, शुभविवाह सोहळ्यास आशीर्वाद देण्यासाठी आपणास सप्रेम आमंत्रण',gf:'जयंत गावळी',gp:'श्री. विकास गावळी व सौ. अर्चना गावळी यांचे सुपुत्र',bf:'हर्षिका आरेकर',bp:'श्री. उमेश आरेकर व सौ. दीपाली आरेकर यांची सुकन्या',
+cdT:'मंगलाष्टकास उरलेला वेळ',calT:'कॅलेंडरमध्ये जोडा',fnT:'सोहळे',vnT:'स्थळ',stT:'आमची गोष्ट',hon:'आपल्या उपस्थितीने व आशीर्वादाने आमचा दिवस पूर्ण होईल.',love:'स्नेहांकित, गावळी व आरेकर परिवार',
+u:['दिवस','तास','मिनिटे','सेकंद'],col:'रंग',dress:'पोशाख',map:'गुगल मॅप्समध्ये उघडा',wed:'विवाह',rec:'स्वागत समारंभ',
+days:{28:'गुरुवार, 28 जानेवारी',29:'शुक्रवार, 29 जानेवारी',30:'शनिवार, 30 जानेवारी'},
+fn:{haldi:'हळद',seemanti:'सीमंत पूजन',baraat:'वरात',mangal:'मंगलाष्टक',lunch:'भोजन',laxmi:'लक्ष्मीपूजन',recep:'स्वागत समारंभ'},
+colv:{yellow:'पिवळा'},
+pl:{silver:'सिल्व्हर ओक वाटिका, इंदूर',bhopal:'कांता श्रावण पॅलेस'},
+va:{silver:'सिल्व्हर ओक वाटिका, राजीव गांधी चौक, एबी रोड, पिपलिया पाला जवळ, इंदूर',bhopal:'कांता श्रावण पॅलेस, न्यू फोर लेन रोड, नरेला शंकरी रोड, दुर्गेश विहार, अयोध्या नगर, भोपाळ'},
+vt:{silver:'शुक्रवार, 29 जानेवारी 2027 · मंगलाष्टक दुपारी 12:02',bhopal:'शनिवार, 30 जानेवारी 2027 · सायंकाळी 7:30'},
+cap:['जिथे नजरेनेच सारे काही सांगितले','साधे दिवस, गोड हसू','प्रत्येक सणात, एकत्र','एकत्र, आयुष्यभराच्या वाटेवर','ज्या दिवशी आम्ही होकार दिला']}
+};
+/* Edit this list to add venue / dress / colour per function: place:'silver'|'bhopal', dress:'text', col:'yellow', hex:'#f2c230' */
+var FN=[{k:'haldi',d:28,t:'10:30 AM',col:'yellow',hex:'#f2c230'},{k:'seemanti',d:28,t:'3:30 PM'},{k:'recep',d:28,t:'7:30 PM'},{k:'baraat',d:29,t:'10:00 AM'},{k:'mangal',d:29,t:'12:02 PM',place:'silver'},{k:'lunch',d:29,t:'2:00 PM'},{k:'laxmi',d:29,t:'5:30 PM'},{k:'recep',d:30,t:'7:30 PM',place:'bhopal'}];
+var L='en',$=function(s){return document.querySelector(s)};
+var FLW='<svg class="fl"><use href="#fl"/></svg>';
+function render(){
+ var t=T[L];document.documentElement.lang=L;
+ document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=t[e.dataset.i]});
+ document.querySelectorAll('[data-c]').forEach(function(e){e.textContent=t.cap[e.dataset.c]});
+ document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===L)});
+ var h='',last=0;
+ FN.forEach(function(f){
+  if(f.d!==last){if(last)h+='</div>';last=f.d;h+='<div class="day">'+FLW+t.days[f.d]+FLW+'</div><div class="tl">'}
+  h+='<div class="card">'+FLW+'<h3>'+t.fn[f.k]+'</h3><div class="tm">'+f.t+'</div>';
+  if(f.place)h+='<div class="m">'+t.pl[f.place]+'</div>';
+  if(f.dress)h+='<div class="m">'+t.dress+': '+f.dress+'</div>';
+  if(f.col)h+='<div class="m">'+t.col+': <span class="sw" style="background:'+f.hex+'"></span>'+t.colv[f.col]+'</div>';
+  h+='</div>'});
+ $('#fn').innerHTML=h+'</div>';
+ $('#vn').innerHTML=['silver','bhopal'].map(function(k){return '<div class="vc"><h3>'+(k==='silver'?t.wed:t.rec)+'</h3><div class="a">'+t.va[k]+'</div><div class="tm">'+t.vt[k]+'</div><a class="btn" target="_blank" rel="noopener" href="'+MAPS[k]+'">'+t.map+'</a></div>'}).join('');
+ tick()}
+function tick(){
+ var d=Math.max(0,new Date('2027-01-29T12:02:00+05:30')-Date.now())/1000,v=[Math.floor(d/86400),Math.floor(d%86400/3600),Math.floor(d%3600/60),Math.floor(d%60)];
+ $('#cd').innerHTML=v.map(function(n,i){return '<div><b>'+n+'</b><span>'+T[L].u[i]+'</span></div>'}).join('')}
+setInterval(tick,1000);
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){L=b.dataset.l;try{localStorage.setItem('jhl',L)}catch(e){}render()}});
+try{var s=localStorage.getItem('jhl');if(s&&T[s])L=s}catch(e){}
+render();
+/* petals */
+var P=$('#petals'),cl=['#f3b3c0','#fff4ef','#e8c777','#e08aa0','#f7d3c4'];
+for(var i=0;i<16;i++){var p=document.createElement('i');p.className='pt';p.style.cssText='left:'+Math.random()*100+'%;background:'+cl[i%5]+';animation-duration:'+(9+Math.random()*9)+'s;animation-delay:-'+Math.random()*14+'s;--dx:'+(Math.random()*80-40)+'px;transform:scale('+(.6+Math.random()*.8)+')';P.appendChild(p)}
+/* music */
+var au=null,mb=$('#mus'),fade=null;
+if(MUSIC){au=new Audio(MUSIC);au.loop=true;au.volume=0;mb.classList.add('show')}
+function fadeTo(v,ms){clearInterval(fade);var st=(v-au.volume)/(ms/50);fade=setInterval(function(){var n=au.volume+st;if((st>0&&n>=v)||(st<=0&&n<=v)){au.volume=Math.max(0,Math.min(1,v));clearInterval(fade);if(v===0)au.pause()}else au.volume=Math.max(0,Math.min(1,n))},50)}
+function play(){au.play().then(function(){mb.classList.add('play');fadeTo(.35,3500)}).catch(function(){})}
+mb.onclick=function(){if(au.paused){play()}else{mb.classList.remove('play');fadeTo(0,500)}};
+/* open */
+$('#seal').onclick=function(){$('#cover').classList.add('open');document.body.classList.remove('lock');document.body.classList.add('opened');if(au)play();setTimeout(function(){$('#cover').style.display='none'},1800)};
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+/* carousel */
+var car=$('#car'),sl=[].slice.call(car.children),dots=$('#dots'),idx=0,hold=0;
+sl.forEach(function(){dots.appendChild(document.createElement('i'))});
+function mark(){var c=car.scrollLeft+car.clientWidth/2,b=0,bd=1e9;sl.forEach(function(s,i){var d=Math.abs(s.offsetLeft+s.offsetWidth/2-c);if(d<bd){bd=d;b=i}});idx=b;[].forEach.call(dots.children,function(d,i){d.classList.toggle('on',i===b)})}
+car.addEventListener('scroll',mark);mark();
+['touchstart','mousedown'].forEach(function(ev){car.addEventListener(ev,function(){hold=Date.now()+9000})});
+setInterval(function(){if(Date.now()<hold||document.body.classList.contains('lock'))return;var n=(idx+1)%sl.length,s=sl[n];car.scrollTo({left:s.offsetLeft-(car.clientWidth-s.offsetWidth)/2,behavior:'smooth'})},4500);
+</script>
+</body>
+</html>
